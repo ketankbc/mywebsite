@@ -19,3 +19,25 @@ description: Blog posts by Ketan Chavan.
 {% else %}
 <p class="blog-empty">No posts yet.</p>
 {% endif %}
+{% capture pdf_links %}
+  {% assign files = site.static_files | sort_natural: "name" %}
+  {% for file in files %}
+    {% assign folder = file.path | slice: 0, 13 %}
+    {% assign extension = file.extname | downcase %}
+    {% if folder == "/assets/blog/" and extension == ".pdf" %}
+      <li class="blog-list-item">
+        <a href="{{ file.path | relative_url | uri_escape | escape }}">
+          {{ file.basename | replace: "-", " " | replace: "_", " " | escape }}
+        </a>
+      </li>
+    {% endif %}
+  {% endfor %}
+{% endcapture %}
+
+{% assign pdf_links = pdf_links | strip %}
+{% if pdf_links != "" %}
+  <h2>PDF articles</h2>
+  <ul class="blog-list">
+    {{ pdf_links }}
+  </ul>
+{% endif %}
