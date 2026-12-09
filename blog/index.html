@@ -1,0 +1,21 @@
+---
+layout: blog
+title: Blog
+description: Blog posts by Ketan Chavan.
+---
+<header class="blog-heading">
+  <h1>Blog</h1>
+</header>
+{% if site.posts.size > 0 %}
+<ul class="blog-list">
+  {% for post in site.posts %}
+  <li class="blog-list-item">
+    <time class="blog-date" datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: '%d %B %Y' }}</time>
+    <h2><a href="{{ post.url | relative_url }}">{{ post.title | escape }}</a></h2>
+    {% if post.description %}<p>{{ post.description | escape }}</p>{% endif %}
+  </li>
+  {% endfor %}
+</ul>
+{% else %}
+<p class="blog-empty">No posts yet.</p>
+{% endif %}

@@ -1,0 +1,102 @@
+.blog-page {
+  min-height: 100vh;
+}
+
+.blog-main {
+  width: min(100% - 2.5rem, 46rem);
+  margin-inline: auto;
+  padding-block: clamp(3rem, 9vw, 7rem);
+  overflow-wrap: anywhere;
+}
+
+.blog-heading {
+  padding-bottom: 1.5rem;
+  border-bottom: 1px solid var(--line);
+}
+
+.blog-heading h1 {
+  margin: 0;
+  font-size: clamp(2.5rem, 7vw, 4.25rem);
+  line-height: 1.08;
+  letter-spacing: -.055em;
+}
+
+.blog-heading time {
+  margin-bottom: .75rem;
+}
+
+.blog-date {
+  display: block;
+  color: var(--muted);
+  font: .875rem var(--mono);
+}
+
+.blog-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.blog-list-item {
+  padding-block: 1.5rem;
+  border-bottom: 1px solid var(--line);
+}
+
+.blog-list-item h2 {
+  margin: .5rem 0 0;
+  font-size: 1.35rem;
+  line-height: 1.35;
+}
+
+.blog-list-item p,
+.blog-empty {
+  color: var(--muted);
+  line-height: 1.65;
+}
+
+.blog-list-item p {
+  margin: .5rem 0 0;
+}
+
+.blog-back {
+  display: inline-block;
+  margin-bottom: 1.75rem;
+}
+
+.blog-back,
+.blog-list-item a,
+.blog-content a {
+  color: #003da5;
+  text-decoration: underline;
+  text-underline-offset: .2em;
+}
+
+.blog-content {
+  padding-top: .75rem;
+  line-height: 1.75;
+}
+
+.blog-content img {
+  max-width: 100%;
+  height: auto;
+}
+
+.blog-content pre {
+  overflow-x: auto;
+  padding: 1rem;
+  background: #e8ece6;
+  border-radius: .25rem;
+}
+
+.blog-content table {
+  display: block;
+  overflow-x: auto;
+  border-collapse: collapse;
+}
+
+.blog-content th,
+.blog-content td {
+  padding: .5rem .75rem;
+  border: 1px solid var(--line);
+  text-align: left;
+}

@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  {% if page.description %}<meta name="description" content="{{ page.description | escape }}">{% endif %}
+  <title>{{ page.title | escape }} | Ketan Chavan</title>
+  <link rel="icon" href="{{ '/assets/img/favicon.ico' | relative_url }}" sizes="any">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="{{ '/css/modern.css' | relative_url }}?v=4">
+  <link rel="stylesheet" href="{{ '/css/blog.css' | relative_url }}">
+</head>
+<body class="blog-page">
+  <header class="topbar">
+    <a class="wordmark" href="{{ '/' | relative_url }}" aria-label="Ketan Chavan home">
+      <span class="wordmark-icon" aria-hidden="true">KC</span><span>Ketan Chavan</span>
+    </a>
+    <a class="contact-top" href="{{ '/' | relative_url }}">Home</a>
+  </header>
+  <main class="blog-main">
+    {{ content }}
+  </main>
+</body>
+</html>

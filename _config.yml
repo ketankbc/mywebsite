@@ -1,0 +1,8 @@
+timezone: Asia/Kolkata
+permalink: /blog/:year/:month/:day/:slug/
+defaults:
+  - scope:
+      path: ""
+      type: posts
+    values:
+      layout: post

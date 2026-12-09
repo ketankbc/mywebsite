@@ -25,6 +25,7 @@
 .playground-launcher-icon{width:28px;height:28px;border-radius:50%;display:grid;place-items:center;background:var(--accent);color:var(--ink);font-size:13px}
 .playground-panel{position:absolute;right:0;bottom:60px;width:min(370px,calc(100vw - 32px));padding:20px;background:#f7f8f5;border:1px solid var(--line);border-radius:12px;box-shadow:0 24px 70px rgba(17,23,26,.2);opacity:0;visibility:hidden;transform:translateY(10px) scale(.98);transform-origin:bottom right;transition:opacity .2s ease,transform .2s ease,visibility .2s}
 .playground-shell.is-open .playground-panel{opacity:1;visibility:visible;transform:translateY(0) scale(1)}
+.playground-panel{max-height:calc(100vh - 96px);max-height:calc(100dvh - 96px);overflow-y:auto;overscroll-behavior:contain}
 .playground-panel-head{display:flex;gap:16px;align-items:flex-start;padding-bottom:17px;border-bottom:1px solid var(--line)}
 .playground-kicker{margin:0 0 7px!important;color:var(--accent-deep)!important;font:500 9px var(--mono)!important;letter-spacing:.13em!important}
 .playground-panel h2{margin:0;font-size:25px;letter-spacing:-.055em;line-height:1}
